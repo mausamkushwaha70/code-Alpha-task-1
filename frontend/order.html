@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Order</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Simple Store</a>
+    <a class="cart-link" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+  </header>
+
+  <main class="container small-container">
+    <h1>Order Processing</h1>
+    <form id="orderForm" class="order-form">
+      <label for="customerName">Name</label>
+      <input id="customerName" name="customerName" type="text" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="4" required></textarea>
+
+      <button type="submit">Place Order</button>
+    </form>
+    <div id="orderResult"></div>
+  </main>
+
+  <script src="js/order.js"></script>
+</body>
+</html>
